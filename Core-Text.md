@@ -1,0 +1,13 @@
+## Extract Text Size 
+
+```swift 
+extension UIFont {
+    func sizeOfString (string: String, constrainedToWidth width: Double) -> CGSize {
+        return NSString(string: string).boundingRectWithSize(CGSize(width: width, height: DBL_MAX),
+            options: NSStringDrawingOptions.UsesLineFragmentOrigin,
+            attributes: [NSFontAttributeName: self],
+            context: nil).size
+    }
+}
+```
+- Text에 Emoji가 삽입되어 있는 경우 제대로 작동되지 않음  
