@@ -1,5 +1,6 @@
-## Extract Text Size 
+# Extract Text Size 
 
+### Example Code
 ```swift 
 extension UIFont {
     func sizeOfString (string: String, constrainedToWidth width: Double) -> CGSize {
@@ -10,4 +11,6 @@ extension UIFont {
     }
 }
 ```
-- Text에 Emoji가 삽입되어 있는 경우 제대로 작동되지 않음  
+
+### 문제점
+* Text에 Emoji가 삽입되어 있는 경우 제대로 작동되지 않음  
